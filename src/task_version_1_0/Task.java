@@ -2,18 +2,23 @@ package task_version_1_0;
 
 public class Task {
 
+    private int id;
     private String name;
     private String description;
-    private int id;
     private Status status;
 
     public Task(String name, String description, int id) {
+
+        this.id = id;
         this.name = name;
         this.description = description;
-        this.id = id;
         this.status = Status.NEW;
     }
 
+    public int getId() {
+
+        return id;
+    }
 
     public String getName() {
 
@@ -22,11 +27,6 @@ public class Task {
     public String getDescription() {
 
         return description;
-    }
-
-    public int getId() {
-
-        return id;
     }
 
     public Status getStatus() {

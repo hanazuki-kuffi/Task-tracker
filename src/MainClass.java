@@ -12,8 +12,8 @@ public class MainClass {
         System.out.println(task.getId());
         System.out.println(task.getStatus());
 
-        Subtask subtask = new Subtask("clean kitchen", "clean all tools and dishes", 2);
-        System.out.println(subtask.getName());
+//        Subtask subtask = new Subtask("clean kitchen", "clean all tools and dishes", 2, );
+//        System.out.println(subtask.getName());
 
 
     }

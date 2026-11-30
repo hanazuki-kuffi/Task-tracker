@@ -4,10 +4,10 @@ import java.util.ArrayList;
 
 public class Epic extends Task{
 
-    ArrayList<Subtask> list;
+    ArrayList<Subtask> subtasks;
 
-    public Epic(String name, String description, int id, ArrayList<Subtask> list) {
+    public Epic(String name, String description, int id, ArrayList<Subtask> subtasks) {
         super(name, description, id);
-        this.list = list;
+        this.subtasks = subtasks;
     }
 }
