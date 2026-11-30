@@ -3,8 +3,7 @@ package task_version_1_0;
 import java.util.HashMap;
 
 public class TaskManager {
-
-    int i;
+    private static Integer unicID = 1;
 
     HashMap<Integer, Task> tasks = new HashMap<>();
     HashMap<Integer, Subtask> subtasks = new HashMap<>();
@@ -17,22 +16,21 @@ public class TaskManager {
         epics.put(task.getId(), (Epic) task);
     }
 
-    public void listTasks() {
+    public void listTask() {
 
     }
 
-    public void deleteTasks() {
+    public void delete() {
 
     }
 
-    public void getIdTasks() {
-
+    public static int getId() {
+       return  unicID++;
     }
 
     public void create() {
 
     }
-
 
     public void removeIdTasks() {
 

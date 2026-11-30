@@ -6,10 +6,8 @@ public class Epic extends Task{
 
     ArrayList<Subtask> list;
 
-    public Epic(String nameTask, String description, int id) {
-        super(nameTask, description, id);
-        this.list = new ArrayList<>();
+    public Epic(String name, String description, int id, ArrayList<Subtask> list) {
+        super(name, description, id);
+        this.list = list;
     }
-
-
 }
