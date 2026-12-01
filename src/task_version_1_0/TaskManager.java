@@ -4,11 +4,12 @@ import java.util.ArrayList;
 import java.util.HashMap;
 
 public class TaskManager {
-    private static Integer unicID = 1;
+
+    private static Integer uniqueId = 1;
 
     HashMap<Integer, Task> tasks = new HashMap<>();
     HashMap<Integer, Subtask> subtasks = new HashMap<>();
-    HashMap<Integer, Epic> epics= new HashMap<>();
+    HashMap<Integer, Epic> epics = new HashMap<>();
 
 
     public void update(Task task) {
@@ -18,21 +19,43 @@ public class TaskManager {
 
     }
 
-    public ArrayList getTasks() { // это будет list
-        return
+//    public ArrayList<Task> getAllTasks() { // это будет list
+//        Task task = new Task("csjkcn", " dccds", 4);
+//        ArrayList<TaskManager> listTasks = new ArrayList();
+//        listTasks.add(task);
+//
+//         return listTasks.add(getTask(), getSubtasks(), getEpic());
+
+//    }
+
+    public ArrayList<Task> getTasks() {
+        ArrayList<Task> listTasks = new ArrayList<>();
+
+        for (Task task : tasks.values()) {
+            listTasks.add(task);
+        }
+
+        return listTasks;
     }
 
-    public void getTask() {
+    public ArrayList<Subtask> getSubtasks() {
 
+        ArrayList<Subtask> listSubtasks = new ArrayList<>();
+
+        for(Subtask subtask : subtasks.values()) {
+            listSubtasks.add(subtask);
+        }
+        return listSubtasks;
     }
 
-    public void getSubtasks() {
+    public ArrayList<Epic> getEpics() {
 
+        ArrayList<Epic> listEpics = new ArrayList<>();
 
-    }
-
-    public void getEpic() {
-
+        for (Epic epic : epics.values()) {
+            listEpics.add(epic);
+        }
+        return listEpics;
     }
 
 
@@ -40,8 +63,8 @@ public class TaskManager {
 
     }
 
-    public static int getById() {
-       return  unicID++;
+    public static Integer getById() {
+       return uniqueId++;
     }
 
     public void create() {
@@ -53,7 +76,6 @@ public class TaskManager {
     }
 
     public void getAllSubtasksByEpicId() {
-
 
     }
 
