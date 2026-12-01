@@ -67,7 +67,15 @@ public class TaskManager {
        return uniqueId++;
     }
 
-    public void create() {
+    public void createTask(Task task) {
+
+    }
+
+    public void createSubtask(Subtask subtask) {
+
+    }
+
+    public void createEpic(Epic epic) {
 
     }
 
