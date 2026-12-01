@@ -1,5 +1,6 @@
 package task_version_1_0;
 
+import java.util.ArrayList;
 import java.util.HashMap;
 
 public class TaskManager {
@@ -10,21 +11,36 @@ public class TaskManager {
     HashMap<Integer, Epic> epics= new HashMap<>();
 
 
-    public void updateTasks(Task task) {
+    public void update(Task task) {
         tasks.put(task.getId(), task);
         subtasks.put(task.getId(), (Subtask) task);
         epics.put(task.getId(), (Epic) task);
-    }
-
-    public void listTask() {
 
     }
+
+    public ArrayList getTasks() { // это будет list
+        return
+    }
+
+    public void getTask() {
+
+    }
+
+    public void getSubtasks() {
+
+
+    }
+
+    public void getEpic() {
+
+    }
+
 
     public void delete() {
 
     }
 
-    public static int getId() {
+    public static int getById() {
        return  unicID++;
     }
 
@@ -32,7 +48,12 @@ public class TaskManager {
 
     }
 
-    public void removeIdTasks() {
+    public void deleteById() {
+
+    }
+
+    public void getAllSubtasksByEpicId() {
+
 
     }
 
