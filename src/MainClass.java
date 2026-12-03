@@ -6,7 +6,7 @@ public class MainClass {
 
     public static void main(String[] args) {
 
-        Task task = new Task("clean home", "Clean  home 100% for all the week", 1);
+        Task task = new Task("clean home", "Clean  home 100% for all the week");
 
         System.out.println(task.getName());
         System.out.println(task.getDescription());

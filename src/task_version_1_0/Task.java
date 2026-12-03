@@ -7,9 +7,8 @@ public class Task {
     private String description;
     private Status status;
 
-    public Task(String name, String description, int id) {
+    public Task(String name, String description) {
 
-        this.id = id;
         this.name = name;
         this.description = description;
         this.status = Status.NEW;
