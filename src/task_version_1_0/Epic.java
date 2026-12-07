@@ -6,15 +6,13 @@ public class Epic extends Task{
 
     private ArrayList<Subtask> subtasks;
 
-    public Epic(String name, String description, int id, ArrayList<Subtask> subtasks) {
-        super(name, description, id);
+    public Epic(String name, String description, ArrayList<Subtask> subtasks) {
+        super(name, description);
         this.subtasks = subtasks;
     }
 
     public ArrayList getSubtasks() {
         return subtasks;
     }
-
-
 
 }

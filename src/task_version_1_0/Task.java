@@ -2,7 +2,6 @@ package task_version_1_0;
 
 public class Task {
 
-    private int id;
     private String name;
     private String description;
     private Status status;
@@ -12,11 +11,6 @@ public class Task {
         this.name = name;
         this.description = description;
         this.status = Status.NEW;
-    }
-
-    public int getId() {
-
-        return id;
     }
 
     public String getName() {

@@ -5,17 +5,22 @@ import java.util.HashMap;
 
 public class TaskManager {
 
-    private static Integer uniqueId = 1;
+    private static int uniqueId;
 
     HashMap<Integer, Task> tasks = new HashMap<>();
     HashMap<Integer, Subtask> subtasks = new HashMap<>();
     HashMap<Integer, Epic> epics = new HashMap<>();
 
 
-    public void update(Task task) {
-        tasks.put(task.getId(), task);
-        subtasks.put(task.getId(), (Subtask) task);
-        epics.put(task.getId(), (Epic) task);
+    public void updateTask() {
+
+    }
+
+    public void updateSubtask() {
+
+    }
+
+    public void updateEpic() {
 
     }
 
@@ -63,9 +68,6 @@ public class TaskManager {
 
     }
 
-    public static Integer getById() {
-       return uniqueId++;
-    }
 
     public void createTask(Task task) {
 
