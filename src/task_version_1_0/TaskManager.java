@@ -5,7 +5,7 @@ import java.util.HashMap;
 
 public class TaskManager {
 
-    private static int uniqueId = 0;
+    private static int uniqueId = 1;
 
     private HashMap<Integer, Task> tasks = new HashMap<>();
     private HashMap<Integer, Subtask> subtasks = new HashMap<>();
@@ -14,26 +14,17 @@ public class TaskManager {
 
 
 
-    public void updateTask(Task task) {
-        tasks.put(task.getId(), task);
+    public void updateTask(int id, Task newTask) {
+        tasks.replace(id, tasks.get(id), newTask);
     }
 
-    public void updateSubtask(Subtask subtask) {
-        subtasks.put(subtask.getId(), subtask);
+    public void updateSubtask(int id, Subtask newSubtask) {
+        subtasks.replace(id, subtasks.get(id), newSubtask);
     }
 
-    public void updateEpic(Epic epic) {
-        epics.put(epic.getId(), epic);
+    public void updateEpic(int id, Epic newEpic) {
+        epics.replace(id,epics.get(id), newEpic);
     }
-
-//    public ArrayList<Task> getAllTasks() { // это будет list
-//        Task task = new Task("csjkcn", " dccds", 4);
-//        ArrayList<TaskManager> listTasks = new ArrayList();
-//        listTasks.add(task);
-//
-//         return listTasks.add(getTask(), getSubtasks(), getEpic());
-
-//    }
 
     public ArrayList<Task> getTasks() {
         ArrayList<Task> listTasks = new ArrayList<>();
@@ -66,21 +57,32 @@ public class TaskManager {
     }
 
 
-    public void deleteTask() {
-
+    public void deleteAllTasks() {
+        tasks.clear();
+        subtasks.clear();
+        epics.clear();
     }
 
-    public void deleteSubtask() {
-
+    public void getTaskById(int id) {
+        if (tasks.containsKey(id)) {
+            tasks.get(id);
+        }
     }
 
-    public void deleteEpic() {
-
+    public void getSubtaskByIdk(int id) {
+        if (subtasks.containsKey(id)) {
+            subtasks.get(id);
+        }
     }
 
+    public void getEpicById(int id) {
+        if (epics.containsKey(id)) {
+            epics.get(id);
+        }
+    }
 
     public void createTask(Task task) {
-        uniqueId++; ///если мы берем у одного и тоже класса несколько экземпляров то id не должен обнуляться
+        uniqueId++;  //если мы берем у одного и тоже класса несколько экземпляров то id не должен обнуляться
 
     }
 
@@ -92,11 +94,27 @@ public class TaskManager {
         uniqueId++;
     }
 
-    public void deleteById() {
+    public void deleteById(int id) {
+
+        if (tasks.containsKey(id)) {
+            tasks.remove(id);
+            return;
+        }
+
+        if (epics.containsKey(id)) {
+            epics.remove(id);
+            return;
+        }
+
+        if (subtasks.containsKey(id)) {
+            subtasks.remove(id);
+            return;
+        }
 
     }
 
     public void getAllSubtasksByEpicId() {
+
 
     }
 
