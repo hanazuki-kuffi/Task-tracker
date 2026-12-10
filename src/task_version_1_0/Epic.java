@@ -11,7 +11,7 @@ public class Epic extends Task{
         this.subtasks = subtasks;
     }
 
-    public ArrayList getSubtasks() {
+    public ArrayList<Subtask> getSubtasks() {
         return subtasks;
     }
 

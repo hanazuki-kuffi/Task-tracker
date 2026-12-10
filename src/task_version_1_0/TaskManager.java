@@ -12,8 +12,6 @@ public class TaskManager {
     private HashMap<Integer, Epic> epics = new HashMap<>();
 
 
-
-
     public void updateTask(int id, Task newTask) {
         tasks.replace(id, tasks.get(id), newTask);
     }
@@ -26,7 +24,7 @@ public class TaskManager {
         epics.replace(id,epics.get(id), newEpic);
     }
 
-    public ArrayList<Task> getTasks() {
+    public ArrayList<Task> getListTasks() {
         ArrayList<Task> listTasks = new ArrayList<>();
 
         for (Task task : tasks.values()) {
@@ -36,7 +34,7 @@ public class TaskManager {
         return listTasks;
     }
 
-    public ArrayList<Subtask> getSubtasks() {
+    public ArrayList<Subtask> getListSubtasks() {
 
         ArrayList<Subtask> listSubtasks = new ArrayList<>();
 
@@ -46,7 +44,7 @@ public class TaskManager {
         return listSubtasks;
     }
 
-    public ArrayList<Epic> getEpics() {
+    public ArrayList<Epic> getListEpics() {
 
         ArrayList<Epic> listEpics = new ArrayList<>();
 
@@ -112,9 +110,7 @@ public class TaskManager {
         }
 
     }
-
     public void getAllSubtasksByEpicId() {
-
 
     }
 
