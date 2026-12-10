@@ -7,7 +7,7 @@ public class Task {
     private String description;
     private Status status;
 
-    public Task( String name, String description) {
+    public Task(String name, String description) {
 
         this.name = name;
         this.description = description;
@@ -15,7 +15,14 @@ public class Task {
     }
 
     public int getId() {
+
         return id;
+    }
+
+    public void setId(int id) {
+        if (this.id == 0) {
+            this.id = id;
+        }
     }
 
     public String getName() {
