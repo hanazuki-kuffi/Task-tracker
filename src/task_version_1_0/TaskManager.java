@@ -17,33 +17,26 @@ public class TaskManager {
         this.epics = epics;
     }
 
-    public int getUniqueId() {
-        return uniqueId++;
+
+    public void createTask(Task task) {
+
+         tasks.put(uniqueId++, task); // мынаны хэшка ставим
+         task.setId(uniqueId); // мынаны объектке ставим
     }
 
-    public void createTask(int id, Task task) {
+    public void createEpic(Epic epic) {
 
-         id = getUniqueId();
-         tasks.put(id, task);
-         task.setId(id);
+        epics.put(uniqueId++, epic);
+        epic.setId(uniqueId);
     }
 
-    public void createEpic(int id, Epic epic) {
+    public void createSubtask(Subtask subtask) {
 
-        id = getUniqueId();
-        epics.put(id, epic);
-        epic.setId(id);
-    }
-
-    public void createSubtask(int id, Subtask subtask) {
-
-        id = getUniqueId();
-        subtasks.put(id, subtask);
-        subtask.setId(id);
+        subtasks.put(uniqueId++, subtask);
+        subtask.setId(uniqueId);
 
         Epic epic = subtask.getEpic();
-        epic.addS
-
+        epic.addSubtask(subtask.getId());
 
     }
 
@@ -138,5 +131,7 @@ public class TaskManager {
     public void getAllSubtasksByEpicId() {
 
     }
+
+    //
 
 }
