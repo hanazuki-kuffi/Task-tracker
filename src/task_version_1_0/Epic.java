@@ -4,14 +4,14 @@ import java.util.ArrayList;
 
 public class Epic extends Task{
 
-    private ArrayList<Subtask> subtasks;
+    private ArrayList<Integer> subtasks;
 
-    public Epic(String name, String description, ArrayList<Subtask> subtasks) {
+    public Epic(String name, String description, ArrayList<Integer> subtasks) {
         super(name, description);
         this.subtasks = subtasks;
     }
 
-    public ArrayList<Subtask> getSubtasks() {
+    public ArrayList<Integer> getSubtasks() {
         return subtasks;
     }
 

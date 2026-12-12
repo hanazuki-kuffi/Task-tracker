@@ -5,12 +5,32 @@ import java.util.HashMap;
 
 public class TaskManager {
 
-    private static int uniqueId = 1;
+    private  int uniqueId = 1;
 
-    private HashMap<Integer, Task> tasks = new HashMap<>();
-    private HashMap<Integer, Subtask> subtasks = new HashMap<>();
-    private HashMap<Integer, Epic> epics = new HashMap<>();
+    private HashMap<Integer, Task> tasks;
+    private HashMap<Integer, Subtask> subtasks;
+    private HashMap<Integer, Epic> epics;
 
+    public TaskManager(HashMap<Integer, Task> tasks, HashMap<Integer, Subtask> subtasks, HashMap<Integer, Epic> epics) {
+        this.tasks = tasks;
+        this.subtasks = subtasks;
+        this.epics = epics;
+    }
+
+    public void createTask(int i, Task task) {
+        uniqueId++;  //если мы берем у одного и тоже класса несколько экземпляров то id не должен обнуляться
+
+    }
+
+    public void createSubtask(int i, Subtask subtask) {
+
+        uniqueId++;
+    }
+
+    public void createEpic(int i, Epic epic) {
+
+        uniqueId++;
+    }
 
     public void updateTask(int id, Task newTask) {
         tasks.replace(id, tasks.get(id), newTask);
@@ -79,18 +99,6 @@ public class TaskManager {
         }
     }
 
-    public void createTask(Task task) {
-        uniqueId++;  //если мы берем у одного и тоже класса несколько экземпляров то id не должен обнуляться
-
-    }
-
-    public void createSubtask(Subtask subtask) {
-        uniqueId++;
-    }
-
-    public void createEpic(Epic epic) {
-        uniqueId++;
-    }
 
     public void deleteById(int id) {
 
