@@ -17,20 +17,37 @@ public class TaskManager {
         this.epics = epics;
     }
 
-    public void createTask(int i, Task task) {
-        uniqueId++;  //если мы берем у одного и тоже класса несколько экземпляров то id не должен обнуляться
+    public int getUniqueId() {
+        return uniqueId++;
+    }
+
+    public void createTask(int id, Task task) {
+
+         id = getUniqueId();
+         tasks.put(id, task);
+         task.setId(id);
+    }
+
+    public void createEpic(int id, Epic epic) {
+
+        id = getUniqueId();
+        epics.put(id, epic);
+        epic.setId(id);
+    }
+
+    public void createSubtask(int id, Subtask subtask) {
+
+        id = getUniqueId();
+        subtasks.put(id, subtask);
+        subtask.setId(id);
+
+        Epic epic = subtask.getEpic();
+        epic.addS
+
 
     }
 
-    public void createSubtask(int i, Subtask subtask) {
 
-        uniqueId++;
-    }
-
-    public void createEpic(int i, Epic epic) {
-
-        uniqueId++;
-    }
 
     public void updateTask(int id, Task newTask) {
         tasks.replace(id, tasks.get(id), newTask);
