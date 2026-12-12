@@ -20,37 +20,45 @@ public class TaskManager {
 
     public void createTask(Task task) {
 
-         tasks.put(uniqueId++, task); // мынаны хэшка ставим
-         task.setId(uniqueId); // мынаны объектке ставим
+         tasks.put(uniqueId++, task); // мынаны хэшка ставим    task(key: id, value: name, description, status.NEW)
+         task.setId(uniqueId); // мынаны объектке ставим      Task task = new Task(): id
     }
 
     public void createEpic(Epic epic) {
 
-        epics.put(uniqueId++, epic);
-        epic.setId(uniqueId);
+        epics.put(uniqueId++, epic);  // epic(key: id, value: name, description, status.NEW, list Integer [id subtask])
+        epic.setId(uniqueId);      //  Epic epic = new Epic(): id
     }
 
     public void createSubtask(Subtask subtask) {
 
-        subtasks.put(uniqueId++, subtask);
-        subtask.setId(uniqueId);
+        subtasks.put(uniqueId++, subtask); // subtask(key: id value: name, description, status.NEW, obj epic)
+        subtask.setId(uniqueId); // Subtask subtask = new Subtask(): id
 
-        Epic epic = subtask.getEpic();
-        epic.addSubtask(subtask.getId());
+      // goal: subtask-ты epic-ке тыгу калай?
 
+
+        Epic epic = subtask.getEpic(); // что бы сабтаск епикка киру ушиин эффективнее будет когда епикка сабтаскты присвайвание жасаган
+        epic.addSubtask(subtask.getId()); // изначально сабтаск и эпик бир бирине связано болганы ущин через его методов получаем и присвайваем значение
+
+//        Epic = addsubtask;
+//        Subtask = getEpic;
     }
 
 
 
     public void updateTask(int id, Task newTask) {
+
         tasks.replace(id, tasks.get(id), newTask);
     }
 
     public void updateSubtask(int id, Subtask newSubtask) {
+
         subtasks.replace(id, subtasks.get(id), newSubtask);
     }
 
     public void updateEpic(int id, Epic newEpic) {
+
         epics.replace(id,epics.get(id), newEpic);
     }
 
