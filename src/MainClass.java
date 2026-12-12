@@ -1,3 +1,4 @@
+import task_version_1_0.Epic;
 import task_version_1_0.Subtask;
 import task_version_1_0.Task;
 import task_version_1_0.TaskManager;
@@ -15,6 +16,11 @@ public class MainClass {
 
 //        Subtask subtask = new Subtask("clean kitchen", "clean all tools and dishes", 2, );
 //        System.out.println(subtask.getName());
+
+
+
+
+        TaskManager taskManager = new TaskManager()
 
 
     }
