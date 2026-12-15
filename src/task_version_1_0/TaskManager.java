@@ -2,6 +2,7 @@ package task_version_1_0;
 
 import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.List;
 
 public class TaskManager {
 
@@ -99,7 +100,7 @@ public class TaskManager {
         }
     }
 
-    public void getSubtaskByIdk(int id) {
+    public void getSubtaskById(int id) {
         if (subtasks.containsKey(id)) {
             subtasks.get(id);
         }
@@ -130,8 +131,8 @@ public class TaskManager {
         }
 
     }
-    public void getAllSubtasksByEpicId() {
-
-    }
+//    public List<Subtask> getAllSubtasksByEpicId() {
+//        return
+//    }
 
 }
