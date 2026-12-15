@@ -1,8 +1,11 @@
-package task_version_1_0;
+package task_version_1_0.manager;
+
+import task_version_1_0.tasks.Epic;
+import task_version_1_0.tasks.Subtask;
+import task_version_1_0.tasks.Task;
 
 import java.util.ArrayList;
 import java.util.HashMap;
-import java.util.List;
 
 public class TaskManager {
 
@@ -131,8 +134,9 @@ public class TaskManager {
         }
 
     }
-//    public List<Subtask> getAllSubtasksByEpicId() {
-//        return
-//    }
+    public ArrayList<Integer> getAllSubtasksByEpicId(int id) {
+        Epic epic = epics.get(id);
+        return epic.getSubtasks();
+    }
 
 }

@@ -1,7 +1,4 @@
-import task_version_1_0.Epic;
-import task_version_1_0.Subtask;
-import task_version_1_0.Task;
-import task_version_1_0.TaskManager;
+package task_version_1_0.run;
 
 public class MainClass {
 

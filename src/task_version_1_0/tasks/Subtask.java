@@ -1,4 +1,4 @@
-package task_version_1_0;
+package task_version_1_0.tasks;
 
 public class Subtask extends Task {
 

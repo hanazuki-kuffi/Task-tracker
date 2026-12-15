@@ -1,4 +1,6 @@
-package task_version_1_0;
+package task_version_1_0.tasks;
+
+import task_version_1_0.status.Status;
 
 public class Task {
 

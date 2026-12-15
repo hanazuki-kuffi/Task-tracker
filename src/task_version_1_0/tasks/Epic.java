@@ -1,8 +1,8 @@
-package task_version_1_0;
+package task_version_1_0.tasks;
 
 import java.util.ArrayList;
 
-public class Epic extends Task{
+public class Epic extends Task {
 
     private ArrayList<Integer> subtasks;
 
