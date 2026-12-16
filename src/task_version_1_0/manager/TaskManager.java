@@ -18,26 +18,32 @@ public class TaskManager {
 
 
     public Map<Integer, Task> getTasks() {
+
         return tasks;
     }
 
     public Map<Integer, Subtask> getSubtask() {
+
         return subtasks;
     }
 
     public Map<Integer, Epic> getEpics() {
+
         return epics;
     }
 
     public void setTasks(HashMap<Integer, Task> tasks) {
+
         this.tasks = tasks;
     }
 
     public void setSubtasks(HashMap<Integer, Subtask> subtasks) {
+
         this.subtasks = subtasks;
     }
 
     public void setEpics(HashMap<Integer, Epic> epics) {
+
         this.epics = epics;
     }
 
