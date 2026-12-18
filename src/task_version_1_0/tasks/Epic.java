@@ -12,11 +12,15 @@ public class Epic extends Task {
     }
 
     public ArrayList<Integer> getSubtasks() {
-        return subtasks;
+        return new ArrayList<>(subtasks);
     }
 
    public void addSubtask(int id) {
         subtasks.add(id);
+   }
+
+   public void deleteSubtasks(int id) {
+        subtasks.remove(id);
    }
 
 }

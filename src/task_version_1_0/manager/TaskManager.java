@@ -16,41 +16,10 @@ public class TaskManager {
     private HashMap<Integer, Subtask> subtasks;
     private HashMap<Integer, Epic> epics;
 
-
-    public Map<Integer, Task> getTasks() {
-
-        return tasks;
-    }
-
-    public Map<Integer, Subtask> getSubtask() {
-
-        return subtasks;
-    }
-
-    public Map<Integer, Epic> getEpics() {
-
-        return epics;
-    }
-
-    public void setTasks(HashMap<Integer, Task> tasks) {
-
-        this.tasks = tasks;
-    }
-
-    public void setSubtasks(HashMap<Integer, Subtask> subtasks) {
-
-        this.subtasks = subtasks;
-    }
-
-    public void setEpics(HashMap<Integer, Epic> epics) {
-
-        this.epics = epics;
-    }
-
-    public TaskManager(HashMap<Integer, Task> tasks, HashMap<Integer, Subtask> subtasks, HashMap<Integer, Epic> epics) {
-        this.tasks = tasks;
-        this.subtasks = subtasks;
-        this.epics = epics;
+    public TaskManager() {
+        this.tasks = new HashMap<>();
+        this.subtasks = new HashMap<>();
+        this.epics = new HashMap<>();
     }
 
     public void createTask(Task task) {
@@ -77,19 +46,16 @@ public class TaskManager {
 
 
 
-    public void updateTask(int id, Task newTask) {
+    public void updateTask(Task newTask) {
 
-        tasks.replace(id, tasks.get(id), newTask);
     }
 
-    public void updateSubtask(int id, Subtask newSubtask) {
+    public void updateSubtask(Subtask newSubtask) {
 
-        subtasks.replace(id, subtasks.get(id), newSubtask);
     }
 
-    public void updateEpic(int id, Epic newEpic) {
+    public void updateEpic(Epic newEpic) {
 
-        epics.replace(id,epics.get(id), newEpic);
     }
 
     public ArrayList<Task> getListTasks() {
@@ -129,22 +95,25 @@ public class TaskManager {
         epics.clear();
     }
 
-    public void getTaskById(int id) {
+    public int getTaskById(int id) {
         if (tasks.containsKey(id)) {
             tasks.get(id);
         }
+        return id;
     }
 
-    public void getSubtaskById(int id) {
+    public int getSubtaskById(int id) {
         if (subtasks.containsKey(id)) {
             subtasks.get(id);
         }
+        return id;
     }
 
-    public void getEpicById(int id) {
+    public int getEpicById(int id) {
         if (epics.containsKey(id)) {
             epics.get(id);
         }
+        return id;
     }
 
 
@@ -170,5 +139,4 @@ public class TaskManager {
         Epic epic = epics.get(id);
         return epic.getSubtasks();
     }
-
 }
