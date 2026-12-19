@@ -117,24 +117,25 @@ public class TaskManager {
     }
 
 
-    public void deleteById(int id) {
+    public void deleteTaskById(int id) {
 
-        if (tasks.containsKey(id)) {
-            tasks.remove(id);
-            return;
-        }
-
-        if (epics.containsKey(id)) {
-            epics.remove(id);
-            return;
-        }
-
-        if (subtasks.containsKey(id)) {
-            subtasks.remove(id);
-            return;
-        }
-
+        tasks.get(id);
+        tasks.remove(id);
     }
+
+    public void deleteSubtaskById(int id) {
+
+        subtasks.get(id);
+        subtasks.remove(id);
+    }
+
+    public void deleteEpicById(int id) {
+
+        epics.get(id);
+        epics.remove(id);
+    }
+
+
     public ArrayList<Integer> getAllSubtasksByEpicId(int id) {
         Epic epic = epics.get(id);
         return epic.getSubtasks();
