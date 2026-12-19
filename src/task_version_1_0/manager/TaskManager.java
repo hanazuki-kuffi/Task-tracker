@@ -64,7 +64,6 @@ public class TaskManager {
         for (Task task : tasks.values()) {
             listTasks.add(task);
         }
-
         return listTasks;
     }
 
