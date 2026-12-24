@@ -56,6 +56,7 @@ public class TaskManager {
 
     public void updateEpic(Epic newEpic) {
 
+
     }
 
     public ArrayList<Task> getListTasks() {
@@ -114,7 +115,6 @@ public class TaskManager {
         }
         return id;
     }
-
 
     public void deleteTaskById(int id) {
 

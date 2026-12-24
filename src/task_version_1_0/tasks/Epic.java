@@ -8,7 +8,11 @@ public class Epic extends Task {
 
     public Epic(String name, String description, ArrayList<Integer> subtasks) {
         super(name, description);
-        this.subtasks = subtasks;
+        this.subtasks = new ArrayList<>();
+    }
+
+    public Epic(String name, String description) {
+        super(name, description);
     }
 
     public ArrayList<Integer> getSubtasks() {
@@ -21,6 +25,10 @@ public class Epic extends Task {
 
    public void deleteSubtasks(int id) {
         subtasks.remove(id);
+   }
+
+   public void clearSubtasks() {
+        subtasks.clear();
    }
 
 }
