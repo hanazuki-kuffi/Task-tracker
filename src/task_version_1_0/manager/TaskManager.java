@@ -59,6 +59,10 @@ public class TaskManager {
 
     }
 
+    public void updateEpicStatus(int epicId) {
+
+    }
+
     public ArrayList<Task> getListTasks() {
         ArrayList<Task> listTasks = new ArrayList<>();
 
