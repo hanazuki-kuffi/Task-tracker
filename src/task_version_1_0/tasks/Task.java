@@ -7,7 +7,7 @@ public class Task {
     private int id;
     private String name;
     private String description;
-    protected Status status;
+    protected Status status; // был доступным в классе наследника
 
     public Task(String name, String description) {
 

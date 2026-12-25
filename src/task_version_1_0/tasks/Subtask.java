@@ -2,15 +2,15 @@ package task_version_1_0.tasks;
 
 public class Subtask extends Task {
 
-    private Epic epic;
+    private int epicId;
 
-    public Subtask(String name, String description, Epic epic) {
+    public Subtask(String name, String description, int epicId) {
         super(name, description);
-        this.epic = epic;
+        this.epicId = epicId;
     }
 
-    public Epic getEpic() {
-        return epic;
+    public int getEpic() {
+        return epicId;
     }
 
 
