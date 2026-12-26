@@ -27,14 +27,23 @@ public class Task {
         }
     }
 
+    public void setStatus(Status status) {
+        this.status = status;
+    }
+
+
+
     public String getName() {
+
         return name;
     }
     public String getDescription() {
+
         return description;
     }
 
     public Status getStatus() {
+
         return status;
     }
 

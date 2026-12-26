@@ -38,8 +38,8 @@ public class TaskManager {
         subtask.setId(uniqueId); // Subtask subtask = new Subtask(): id
         subtasks.put(uniqueId++, subtask); // subtask(key: id value: name, description, status.NEW, obj epic)
                                              // goal: subtask-ты epic-ке тыгу калай?
-        Epic epic = subtask.getEpic(); // что бы сабтаск епикка киру ушиин эффективнее будет когда епикка сабтаскты присвайвание жасаган
-        epic.addSubtask(subtask.getId()); // изначально сабтаск и эпик бир бирине связано болганы ущин через его методов получаем и присвайваем значение
+//        Epic epic = subtask.getEpic(); // что бы сабтаск епикка киру ушиин эффективнее будет когда епикка сабтаскты присвайвание жасаган
+//        epic.addSubtask(subtask.getId()); // изначально сабтаск и эпик бир бирине связано болганы ущин через его методов получаем и присвайваем значение
 //        Epic = add subtask;
 //        Subtask = getEpic;
     }
@@ -58,7 +58,6 @@ public class TaskManager {
 
 
     }
-
     public void updateEpicStatus(int epicId) {
 
     }

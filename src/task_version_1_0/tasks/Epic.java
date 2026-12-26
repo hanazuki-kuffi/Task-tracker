@@ -20,10 +20,12 @@ public class Epic extends Task {
     }
 
     public void setStatus(Status status) {
+
         this.status = status;
     }
 
     public ArrayList<Integer> getSubtasks() {
+
         return new ArrayList<>(subtasks);
     }
 
@@ -38,6 +40,7 @@ public class Epic extends Task {
    }
 
    public void clearSubtasks() {
+
         subtasks.clear();
    }
 
