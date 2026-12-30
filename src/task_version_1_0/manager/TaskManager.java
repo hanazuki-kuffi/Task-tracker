@@ -58,7 +58,7 @@ public class TaskManager {
 
 
     }
-    public void updateEpicStatus(int epicId) {
+    private void updateEpicStatus(int epicId) {
 
     }
 
