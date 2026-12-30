@@ -14,22 +14,15 @@ public class Epic extends Task {
         this.subtasks = new ArrayList<>();
     }
 
-    public Epic(String name, String description, ArrayList<Integer> subtasks) {
-        super(name, description);
-        this.subtasks = subtasks;
-    }
-
     public void setStatus(Status status) {
         this.status = status;
     }
 
     public ArrayList<Integer> getSubtasks() {
-
         return new ArrayList<>(subtasks);
     }
 
    public void addSubtask(int id) {
-
         subtasks.add(id);
    }
 
@@ -39,7 +32,6 @@ public class Epic extends Task {
    }
 
    public void clearSubtasks() {
-
         subtasks.clear();
    }
 
