@@ -20,7 +20,6 @@ public class Epic extends Task {
     }
 
     public void setStatus(Status status) {
-
         this.status = status;
     }
 
